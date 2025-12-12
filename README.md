@@ -1,25 +1,18 @@
-#!/bin/sh
-# Script para actualizar y limpiar el sistema linux (APT)
+Taketo_Cleaner v0.0.1
 
-yad --title="Taketo Cleaner" --width=400 --text="Update Repositories and Packages"
-echo "----Update Repositories and Packages"
-sudo apt update 
-sudo apt upgrade -y
-sudo apt full-upgrade -y # Optional:Complete Update
+A utility for performing a GNU/Linux system cleanup based on a bash script 
+with yad interface for making the script more entertaining and visually 
+appealing. This script updates software sources, cleans temporary files, 
+cleans the terminal, and at the end displays a message indicating that 
+the entire system has been updated and cleaned.
 
-yad --title="Taketo Cleaner" --width=400 --text="Clean Wasted Packages"
-echo "-----Clean Wasted Packages"
-sudo apt autoremove -y
-sudo apt clean
+Usage
 
-yad --title="Taketo Cleaner" --width=400 --text="Update Snap Packages"
-echo "-----Update Snap Packages"
-# snap refresh # For Snap Packages
-# flatpak update -y # For Flatpak Packages
+- Open a terminal
+- Run the file by typing ./taketo_cleaner.sh` in the terminal.
+- A message will appear with the estimated deployment time, and the terminal 
+will ask for your credentials. The process will then continue automatically 
+until it finishes and displays a message indicating that the system is clean 
+and up-to-date.
 
-yad --title="Taketo Cleaner" --width=400 --text="Clean Terminal"
-echo "-----Clean Terminal"
-clear
 
-yad --title="Taketo Cleaner" --width=400 --text="System Updated and Cleaned"
-exit
