@@ -12,7 +12,7 @@ yad --title="Taketo Cleaner v0.0.1" \
     --text="System Cleaner for GNU/Linux" \
     --text-align=center
 
-yad --title="Taketo Cleaner" \
+yad --title="Taketo Cleaner v0.0.1" \
     --image="stop" \
     --window-icon="info" \
     --center \
@@ -28,7 +28,7 @@ sudo apt update
 sudo apt upgrade -y
 sudo apt full-upgrade -y # Optional:Complete Update
 
-yad --title="Taketo Cleaner" \
+yad --title="Taketo Cleaner v0.0.1" \
     --image="stop" \
     --window-icon="info" \
     --center \
@@ -43,7 +43,7 @@ echo "-----Clean Wasted Packages"
 sudo apt autoremove -y
 sudo apt clean
 
-yad --title="Taketo Cleaner" \
+yad --title="Taketo Cleaner v0.0.1" \
     --image="stop" \
     --window-icon="info" \
     --center \
@@ -58,7 +58,7 @@ echo "-----Update Snap Packages"
 # snap refresh # For Snap Packages
 # flatpak update -y # For Flatpak Packages
 
-yad --title="Taketo Cleaner" \
+yad --title="Taketo Cleaner v0.0.1" \
     --image="stop" \
     --window-icon="info" \
     --center \
@@ -71,7 +71,7 @@ yad --title="Taketo Cleaner" \
 echo "-----Clean Terminal"
 clear
 
-yad --title="Taketo Cleaner" \
+yad --title="Taketo Cleaner v0.0.1" \
     --image="stop" \
     --window-icon="info" \
     --center \
